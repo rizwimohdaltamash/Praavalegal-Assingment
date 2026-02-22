@@ -1,73 +1,100 @@
-# React + TypeScript + Vite
+# ⚖️ PraaVa Legal – Floating Hero Section
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A pixel-perfect recreation of the **"Legal Work Platform"** hero section, built as a frontend assignment. Features a split layout with animated floating cards, blurred background blobs, dark mode, and smooth Framer Motion entrance animations.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠️ Tech Stack
 
-## React Compiler
+![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-latest-EF0072?style=for-the-badge&logo=framer&logoColor=white)
+![Lucide](https://img.shields.io/badge/Lucide_React-latest-F56565?style=for-the-badge&logo=lucide&logoColor=white)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📁 Project Structure
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```
+src/
+├── components/
+│   ├── FloatingCard.tsx   # Reusable pill card (color, rotation, icon, label)
+│   ├── JohnDoeCard.tsx    # Unique portal card variant with avatar & message
+│   └── HeroSection.tsx    # Full split-layout hero section
+├── App.tsx                # Root component with dark mode state
+├── index.css              # Tailwind directives + Google Font import
+tailwind.config.js         # Tailwind 3.4 config (custom colors, keyframes)
+vite.config.ts             # Vite config with PostCSS wired in
+vercel.json                # Vercel deployment config
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 🚀 Getting Started
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Prerequisites
+
+- [Node.js](https://nodejs.org) **v18 or higher**
+- **npm** v9+ (comes with Node.js)
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/rizwimohdaltamash/Praavalegal-Assingment.git
+cd Praavalegal-Assingment
 ```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Start the development server
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:5173](http://localhost:5173) in your browser.
+
+---
+
+## 🏗️ Build for Production
+
+```bash
+npm run build
+```
+
+The output will be in the `dist/` folder.
+
+To preview the production build locally:
+
+```bash
+npm run preview
+```
+
+---
+
+## ☁️ Deploy to Vercel
+
+This project includes a `vercel.json` for zero-config deployment.
+
+1. Push your code to GitHub
+2. Go to [vercel.com](https://vercel.com) → **Add New Project**
+3. Import the `Praavalegal-Assingment` repository
+4. Vercel auto-detects Vite — click **Deploy**
+
+---
+
+## ✨ Features
+
+- 🎨 **Split Layout** — text on the left, floating cards on the right
+- 💊 **Floating Cards** — `FloatingCard` component accepts `color`, `rotation`, `icon`, `label` props
+- 🪪 **John Doe Portal Card** — unique variant with avatar, message, and orange accent bar
+- 🌊 **Background Blobs** — animated blurred shapes behind the content
+- 🌙 **Dark Mode** — toggle via the navbar button (persists on `<html>` class)
+- ⚡ **Framer Motion Animations** — entrance fade-in + scale, hover lift effects, continuous float loops
+- 📱 **Responsive** — floating cards stack gracefully on mobile
