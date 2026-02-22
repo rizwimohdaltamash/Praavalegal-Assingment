@@ -1,6 +1,6 @@
-# ⚖️ PraaVa Legal – Floating Hero Section
+# ⚖️ PraavaLegal – Floating Hero Section
 
-A pixel-perfect recreation of the **"Legal Work Platform"** hero section, built as a frontend assignment. Features a split layout with animated floating cards, blurred background blobs, dark mode, and smooth Framer Motion entrance animations.
+A pixel-perfect recreation of the **"Legal Work Platform"** hero section for **PraavaLegal**, built as a frontend assignment. Features a split layout with animated floating cards, blurred background blobs, dark mode, and smooth Framer Motion entrance animations.
 
 ---
 

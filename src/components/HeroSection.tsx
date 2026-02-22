@@ -22,7 +22,7 @@ export default function HeroSection({ dark, setDark }: HeroSectionProps) {
                         <Gavel size={16} className="text-white" />
                     </span>
                     <span className="font-extrabold text-xl tracking-tight text-brand-dark dark:text-white">
-                        MedSync<span className="text-brand-blue">Legal</span>
+                        Praava<span className="text-brand-blue">Legal</span>
                     </span>
                 </div>
 
